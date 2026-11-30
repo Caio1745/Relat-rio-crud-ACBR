@@ -6,40 +6,40 @@ Este projeto consiste em um sistema de gerenciamento de vagas de estágio desenv
 
 O sistema permite realizar as quatro operações fundamentais do CRUD: cadastrar, consultar, atualizar e excluir vagas por meio de um menu interativo no terminal.
 
-# 🚀 Funcionalidades
+🚀 Funcionalidades
 
 - Create: cadastrar novas vagas de estágio.
 - Read: listar e consultar vagas cadastradas.
 - Update: atualizar informações de uma vaga.
 - Delete: remover vagas do banco de dados.
 
-# 🛠️ Tecnologias utilizadas
+🛠️ Tecnologias utilizadas
 
 - Python
 - SQLite
 - SQL
 
-# 📁 Estrutura do projeto
+📁 Estrutura do projeto
 
 vagas-estagio-sql-puro/
 │
-├── src/
-│   ├── app.py
-│   ├── crud.py
-│   └── test_crud.py
+├──> src/
+│    ├──> app.py
+│    ├──> crud.py
+│    └──> test_crud.py
 │
-├── sql/
-│   ├── schema.sql
-│   ├── dados_exemplo.sql
-│   └── exercicios.sql
+├──> sql/
+│    ├──> schema.sql
+│    ├──> dados_exemplo.sql
+│    └──> exercicios.sql
 │
-├── Atividade/
-│   └── README.md
+├──> Atividade/
+│    └──> README.md
 │
-├── README.md
-└── vagas.db
+├──> README.md
+└──> vagas.db
 
-# ▶️ Como executar
+▶️ Como executar
 
 1. Certifique-se de ter o Python instalado.
 2. Baixe ou clone este repositório.
@@ -50,10 +50,10 @@ python src/app.py
 
 O menu do sistema será exibido no terminal, permitindo utilizar as funcionalidades disponíveis.
 
-# 📚 Objetivo
+📚 Objetivo
 
 O objetivo deste projeto é praticar os conceitos de banco de dados, comandos SQL e operações CRUD, compreendendo como uma aplicação Python se comunica com um banco de dados SQLite.
 
-# 👨‍💻 Projeto acadêmico
+👨‍💻 Projeto acadêmico
 
 Desenvolvido como atividade prática de programação e banco de dados, com foco na utilização de SQL puro integrado ao Python.
