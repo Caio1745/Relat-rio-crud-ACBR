@@ -1,6 +1,6 @@
 Relatório do Crud de Vagas
 
-Explicação do CRUD de Vagas de Estágio com SQLite Puro:
+CRUD de Vagas de Estágio com SQLite Puro
 
 Este projeto consiste em um sistema de gerenciamento de vagas de estágio desenvolvido em Python, utilizando SQLite para armazenar e organizar os dados.
 
